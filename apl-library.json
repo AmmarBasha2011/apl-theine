@@ -1,20 +1,20 @@
 {
-  "name": "theine",
-  "package": "theine",
-  "version": "1.0.0",
-  "title": "مكتبة theine للغة APL",
-  "description": "مكتبة theine للغة APL. كلمات عربية للغة APL تلف حزمة theine.",
-  "entry": "theine_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "theine"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "theine"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-theine"
+ "name": "theine",
+ "package": "theine",
+ "version": "1.0.0",
+ "title": "مكتبة theine للغة APL",
+ "description": "ذاكرة تخزين مؤقّت سريعة بأسماء عربية: الإبطال والسياسات.",
+ "entry": "theine_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "theine"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "theine"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-theine"
 }
